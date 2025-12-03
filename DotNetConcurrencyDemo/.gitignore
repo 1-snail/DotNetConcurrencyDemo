@@ -1,0 +1,311 @@
+# 官方 GitHub .NET gitignore 模板
+# https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
+
+## 全局忽略 ##
+*.swp
+*.*~
+*.lock
+*.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+## .NET Core 项目忽略 ##
+
+# 构建结果
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio 2015/2017 缓存/选项目录
+.vs/
+# 项目文件的代码分析规则
+*.ruleset
+
+# Visual Studio 性能分析器
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# Visual Studio Trace Files
+*.e2e
+
+# TFS 2012 本地工作区
+$tf/
+
+# 指导者插件缓存文件
+*.gpState
+
+# 指导者插件结果文件
+*.d.ts
+
+# 代码覆盖率结果
+*.coverage
+*.coveragexml
+
+# NCrunch
+_NCrunch_*
+.*crunch*.local.xml
+nCrunchTemp_*
+
+# MightyMoose
+*.mm.*
+AutoTest.Net/
+
+# Web workbench (sass)
+.sass-cache/
+
+# 安装shield 文件夹
+[Ee]xpress/
+
+# DocProject 构建助手
+DocProject/buildhelp/
+DocProject/Help/*.HxT
+DocProject/Help/*.HxC
+DocProject/Help/*.hhc
+DocProject/Help/*.hhk
+DocProject/Help/*.hhp
+DocProject/Help/Html2
+DocProject/Help/html
+
+# Click-Once 发布
+publish/
+
+# 发布网站的输出
+*.Publish.xml
+*.azurePubxml
+# 注意：在项目的发布配置文件中取消注释下一行以忽略此文件
+# (*.pubxml)
+
+# Microsoft Azure 网页发布日志
+*.psdc
+*.wpp.targets
+
+# NuGet 包
+packages/
+# 注意：如果启用了 NuGet 包还原，则 NuGet_Packages 文件夹可能是必需的
+# 取消注释下一行以忽略此文件夹
+# !packages/
+
+# 除 .unityweb 扩展名之外的所有其他包
+**/[Pp]ackages/build/
+!**/[Pp]ackages/build/repositories.config
+**/[Pp]ackages/*.nupkg
+
+# 包管理的 NuGet v3
+**/packages/*.nupkg
+
+# 启用 NuGet 包还原的 common 包文件夹
+**/.nuget/
+**/nuget.exe
+**/NuGet.Config
+**/NuGet.exe
+**/NuGet.targets
+
+# Microsoft Azure 生成文件夹
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+# 编译生成的输出
+appsettings.*.json
+appsettings.local.json
+
+# 备份文件
+*.bak
+*.tmp
+
+# 临时生成文件
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Visual Studio 用户选项文件
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Visual Studio 宏文件
+*.vsmac
+
+# 可视化 Studio 2017 临时文件
+~$*
+
+# 单元测试
+**/[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NUnit
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
+
+# Build Results of an ATL Project
+[Dd]ebugPS/
+[Rr]eleasePS/
+dlldata.c
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# 文件系统缓存
+.fake/
+
+# 代码分析器
+.stylecop
+
+# 项目引用
+*.iws
+
+# 生成文件
+*.ipr
+
+# VS Code 文件夹
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# 本地运行设置
+**/.localrunsettings
+
+# 本地运行设置
+**/.runsettings
+
+# Rider 文件夹
+.idea/
+*.sln.iml
+
+# 特定项目的 gitignore
+TestResults/
+TestResults.xml
+
+# 覆盖率报告
+coverage*.xml
+coverage*.json
+*.coverage
+*.coveragexml
+
+# OpenCover UI 报告
+*.opencover.xml
+
+# Visual Studio 代码覆盖率结果
+*.coverage
+
+# 自动创建的文件
+*.orig
+
+# 内存转储
+*.dmp
+
+# 构建过程临时文件
+_tmp/
+
+# 项目依赖项 (node_modules)
+node_modules/
+
+# 前端构建结果
+wwwroot/dist/
+wwwroot/bundle/
+*.bundle.js
+*.min.js
+*.min.css
+.map
+
+## C# 特定忽略 ##
+
+# 用户特定文件
+*.csproj.user
+*.vbproj.user
+
+# 临时文件
+_ReSharper.*
+*.resharper
+*.resharper.user
+
+# 数据库文件
+*.mdf
+*.ldf
+
+# 部署文件
+*.deploy
+
+# 测试结果文件
+*.trx
+
+## 输出目录 ##
+out/
+dist/
+publish/
+appsettings.Development.json
+
+## 证书文件 ##
+*.pfx
+*.pem
+*.cer
+*.crt
+*.key
+
+## 环境文件 ##
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+## 日志文件 ##
+*.log
+*.log.*
+logs/
+
+## IDE 和编辑器 ##
+.idea/
+.vs/
+*.swp
+*.*~
+~$*
+
+## 包管理 ##
+packages/
+NuGet.exe
+NuGet.Config
+NuGet.targets
+
+## 编译生成的文件 ##
+obj/
+bin/
+Debug/
+Release/
+x64/
+x86/
+build/
+
+## 项目特定文件 ##
+*.userprefs
+*.suo
+*.user
+*.sln.docstates
+
+## 依赖项缓存 ##
+.nuget/
+.vs/
